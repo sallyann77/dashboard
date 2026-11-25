@@ -1125,8 +1125,8 @@
   // ── WEATHER (Open-Meteo, free, no API key needed) ──
   async function fetchWeather() {
     try {
-      const lat = 28.6700;
-      const lon = -81.2081;
+      const lat = 28.6993;
+      const lon = -81.1424;
       const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m,uv_index&hourly=temperature_2m,weather_code,precipitation_probability&daily=sunrise,sunset,temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America%2FNew_York&forecast_days=5`;
 
       const resp = await fetch(url);
@@ -1259,7 +1259,7 @@
   // ── NWS ALERTS (free, no API key, checks every 5 min) ──
   async function fetchNWSAlerts() {
     try {
-      const url = 'https://api.weather.gov/alerts/active?point=28.67,-81.2081';
+      const url = 'https://api.weather.gov/alerts/active?point=28.6993,-81.1424';
       const resp = await fetch(url, {
         headers: { 'User-Agent': 'CheyneRanchDashboard (info@cheyneranch.com)' }
       });
